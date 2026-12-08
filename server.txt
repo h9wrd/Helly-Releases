@@ -11,3 +11,4 @@
 # Note: This repository is public. Only put your server URL here (never secrets).
 
 # https://helly.yourdomain.com
+https://helly.yhhpro.top
