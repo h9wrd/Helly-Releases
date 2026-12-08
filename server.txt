@@ -1,0 +1,13 @@
+# Helly Server Address
+#
+# Helly apps (Android, Android TV, Desktop, Smart TV) automatically fetch this
+# file on startup and connect to the first uncommented server URL below.
+#
+# To set or change your Helly server URL (no app rebuild needed):
+#   1. Uncomment the line below and replace it with your Helly server URL
+#      (for example: https://helly.yourdomain.com)
+#   2. Commit the change — apps will automatically connect to it.
+#
+# Note: This repository is public. Only put your server URL here (never secrets).
+
+# https://helly.yourdomain.com
